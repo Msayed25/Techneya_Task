@@ -1,0 +1,2 @@
+[ReportManager] Issue Summary: Total Issues = 1, New issues for Failed Tests = 1, Open issues for Passed Tests = 0, Open issues for Failed Tests = 0. Kindly check the attached Issue details. @16-05-2026 14:55:41.5469 PM
+[ReportManager] Successfully created attachment 'SHAFT Engine Logs - Issues log CSV: 20260516-145541' @16-05-2026 14:55:41.5484 PM
