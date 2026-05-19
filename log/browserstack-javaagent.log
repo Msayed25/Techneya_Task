@@ -72,3 +72,278 @@
 14:55:37.029 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
 14:55:41.106 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
 14:55:41.551 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+10:00:39.039 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+10:00:39.990 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+10:00:45.599 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+10:01:07.889 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+10:01:08.454 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:15:45.378 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+18:15:46.348 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:15:54.533 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:16:19.497 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:16:20.332 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:20:41.942 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+18:20:42.846 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:20:48.357 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:21:13.842 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:21:14.404 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:23:21.182 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+18:23:22.034 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:23:28.591 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:23:52.901 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:23:53.511 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:31:53.450 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+18:31:54.329 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:32:00.783 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:32:29.647 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:32:30.224 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:34:21.559 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+18:34:22.414 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:34:28.063 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:34:56.197 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:34:56.832 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:37:17.348 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+18:37:18.215 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:37:25.630 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:37:50.845 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:37:51.979 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:39:44.607 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+18:39:45.501 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:39:50.769 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:40:27.338 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:40:28.029 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:56:10.236 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+18:56:11.217 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:56:17.365 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:56:48.104 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:56:49.126 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:58:25.519 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+18:58:26.491 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:58:32.076 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:58:59.935 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+18:59:01.771 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:05:36.979 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+19:05:37.923 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:05:44.406 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:06:11.558 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:06:12.127 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:07:06.741 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+19:07:07.689 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:07:16.905 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:07:30.251 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:07:31.315 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:15:00.193 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+19:15:01.190 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:15:08.238 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:15:20.232 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:15:20.713 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:19:47.752 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+19:19:48.656 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:19:54.265 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:20:08.234 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:20:09.580 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:23:42.361 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+19:23:43.284 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:23:49.540 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:24:19.898 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:24:20.398 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:26:17.865 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+19:26:18.804 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:26:23.624 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:26:49.157 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:26:51.259 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:28:07.714 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+19:28:08.663 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:28:14.625 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:28:42.965 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:28:44.502 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:33:52.006 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+19:33:52.937 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:33:59.818 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:34:28.691 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:34:29.237 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:39:49.346 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+19:39:50.256 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:39:56.592 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:40:25.912 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:40:26.408 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:44:50.728 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+19:44:51.663 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:44:56.689 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:45:16.794 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:45:17.688 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:46:58.818 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+19:46:59.835 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:47:05.914 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:47:26.376 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:47:27.095 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:56:41.713 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+19:56:42.703 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:56:47.418 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:57:06.313 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:57:07.940 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:57:46.235 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+19:57:47.222 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:57:52.557 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:58:16.371 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:58:17.489 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:58:35.025 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+19:58:38.876 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:58:49.608 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:59:12.010 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+19:59:12.738 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+22:13:17.449 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+22:13:18.629 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+22:13:26.183 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+22:13:49.013 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+22:13:49.534 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+22:14:39.790 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+22:14:40.998 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+22:14:48.690 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+22:15:06.160 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+22:15:06.832 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:25:12.270 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+21:25:13.291 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:25:26.674 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:25:58.544 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:25:59.551 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:26:10.273 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+21:26:11.366 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:26:19.981 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:26:58.996 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:26:59.609 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:27:40.730 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+21:27:42.506 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:27:53.781 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:29:43.294 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:29:44.062 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:37:48.005 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+21:37:48.880 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:39:10.689 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:39:12.178 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:39:12.242 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:39:19.975 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+21:39:21.176 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:39:26.629 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:39:51.976 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:39:53.972 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:40:10.966 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+21:40:11.839 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:40:18.668 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:40:52.522 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:40:53.416 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:43:18.180 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+21:43:19.075 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:43:25.345 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:43:43.274 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:43:44.092 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:46:01.989 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+21:46:02.899 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:46:09.178 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:46:23.724 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:46:25.067 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:49:47.344 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+21:49:48.269 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:49:54.572 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:50:16.724 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:50:25.571 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:56:12.374 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+21:56:13.269 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:56:20.289 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:56:37.980 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+21:56:38.315 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+22:24:29.914 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+22:24:31.230 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+22:24:39.121 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+22:25:10.891 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+22:25:11.383 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+13:06:40.105 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+13:06:41.140 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+13:06:46.527 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+13:07:06.515 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+13:07:07.623 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+13:11:03.928 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+13:11:04.834 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+13:11:11.008 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+13:11:27.016 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+13:11:27.110 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+13:16:38.830 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+13:16:39.901 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+13:16:45.830 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+13:17:08.971 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+13:17:09.591 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+13:17:40.162 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+13:17:41.048 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+13:17:46.828 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+13:18:12.880 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+13:18:13.410 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+13:20:09.249 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+13:20:10.167 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+13:20:16.084 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+13:20:43.795 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+13:20:44.423 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+13:21:34.601 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+13:21:35.582 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+13:21:41.012 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+13:22:26.745 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+13:22:27.372 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:19:08.651 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+20:19:09.875 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:19:17.833 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:19:42.356 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:19:46.125 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:21:37.685 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+20:21:38.932 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:21:46.112 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:22:00.665 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:22:01.578 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:25:40.724 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+20:25:41.968 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:25:49.768 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:26:09.454 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:26:10.632 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:31:29.785 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+20:31:30.943 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:31:39.967 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:32:05.533 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:32:23.575 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:34:20.541 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+20:34:21.796 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:34:29.015 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:34:51.132 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:34:52.364 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:40:50.471 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+20:40:51.693 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:40:59.424 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:41:33.231 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:41:40.184 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:42:01.879 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+20:42:03.109 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:42:10.810 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:43:01.476 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:43:02.256 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:44:07.033 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+20:44:08.343 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:44:15.979 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:44:49.557 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+20:44:50.580 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+22:07:34.474 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+22:07:35.653 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+22:07:43.890 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+22:08:15.372 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+22:08:38.818 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+22:16:55.846 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+22:16:56.797 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+22:17:02.972 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+22:17:47.267 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+22:17:48.085 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+22:33:54.133 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+22:33:55.110 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+22:34:03.560 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+22:34:38.678 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+22:34:38.960 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+22:39:53.863 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+22:39:54.707 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+22:40:01.058 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+22:40:13.927 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+22:40:14.210 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json

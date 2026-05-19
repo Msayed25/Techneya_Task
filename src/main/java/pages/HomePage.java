@@ -9,16 +9,17 @@ import utils.WaitUtils;
 public class HomePage {
     private WebDriver driver;
 
+    public HomePage(WebDriver driver) {
+        this.driver = driver;
+    }
+
+
     //Locators
     public static final By accountAndListsMenu = By.id("nav-link-accountList");
     public static final By yourorders = By.id("nav_prefetch_yourorders");
     public static final By youraddresses = By.id("nav_prefetch_youraddresses");
     public static final By yourlists = By.cssSelector("a[href*='wishlist'][href*='requiresSignIn=1']");
-
-
-    public HomePage(WebDriver driver) {
-        this.driver = driver;
-    }
+    public static final By todaysdeals = By.xpath("//img[@alt=\"Today's Deals\"]/parent::a");
 
 
 
@@ -56,4 +57,9 @@ public class HomePage {
         public void clickYourLists() {
             WaitUtils.waitForElementClickable(driver, yourlists).click();
         }
+
+        public void clickmegasalesection() {
+        WaitUtils.waitForElementClickable(driver, todaysdeals).click();
+        }
 }
+

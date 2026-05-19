@@ -10,6 +10,13 @@
             </Attribute>
           </value>
         </entry>
+        <entry key="\allure-results\893ef49a-d7c1-4b8a-9c6b-51b365a6485d-attachment.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
       </map>
     </option>
   </component>

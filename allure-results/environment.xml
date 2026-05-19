@@ -50,7 +50,7 @@
   </parameter>
   <parameter>
     <key>sun.java.command</key>
-    <value>com.intellij.rt.testng.RemoteTestNGStarter -usedefaultlisteners false -socket62986 @w@C:\Users\Lenovo\AppData\Local\Temp\idea_working_dirs_testng9.tmp -temp C:\Users\Lenovo\AppData\Local\Temp\idea_testng4.tmp</value>
+    <value>com.intellij.rt.testng.RemoteTestNGStarter -usedefaultlisteners false -socket61916 @w@C:\Users\Lenovo\AppData\Local\Temp\idea_working_dirs_testng5.tmp -temp C:\Users\Lenovo\AppData\Local\Temp\idea_testng9.tmp</value>
   </parameter>
   <parameter>
     <key>jdk.debug</key>
