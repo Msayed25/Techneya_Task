@@ -33,10 +33,6 @@ public class ProductPage {
         return WaitUtils.waitForElementVisible(driver, productprice).getText();
     }
 
-    public void selectQuantity2() {
-        WaitUtils.waitForElementClickable(driver, quantitydropdown).click();
-        WaitUtils.waitForElementClickable(driver, quantity_2).click();
-    }
 
     public void selectQuantity2IfAvailable() {
         try {

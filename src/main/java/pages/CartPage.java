@@ -15,15 +15,17 @@ public class CartPage {
     }
 
     // Locators
-    public static final By cartProductName = By.cssSelector("a.sc-product-title span.a-truncate-cut");
+    public static final By cartProductTitleLink = By.cssSelector("a.sc-product-title");
+    public static final By cartProductName = By.cssSelector("a.sc-product-title span.a-truncate-full");
     public static final By cartProductPrice = By.cssSelector(".sc-apex-cart-price span.a-price span[aria-hidden='true']");
     public static final By cartQuantity = By.cssSelector("fieldset[name='sc-quantity'] span[data-a-selector='inner-value']");
     public static final By cartSubtotal =  By.cssSelector("#sc-subtotal-amount-activecart span.sc-price");
-    public static final By deleteButton = By.id("delete-active");
+    public static final By deleteButton = By.cssSelector("input[data-feature-id='item-delete-button']");
 
     // Functions
     public String getCartProductName() {
-        return WaitUtils.waitForElementVisible(driver, cartProductName).getText();
+        WaitUtils.waitForElementVisible(driver, cartProductTitleLink);
+        return driver.findElement(cartProductName).getAttribute("textContent").trim();
     }
 
     public String getCartProductPrice() {
@@ -38,9 +40,6 @@ public class CartPage {
         return WaitUtils.waitForElementVisible(driver, cartSubtotal).getText();
     }
 
-    public void clickDeleteButton() {
-        WaitUtils.waitForElementClickable(driver, deleteButton).click();
-    }
     public void deletecart() {
         WaitUtils.waitForElementClickable(driver, deleteButton).click();
     }

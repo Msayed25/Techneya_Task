@@ -19,12 +19,6 @@ public class LoginPage {
     public static final By signinbutton  =  By.id("signInSubmit");
 
 
-
-//    public static final By errorMessage = By.cssSelector(".a-alert-content");
-//    public static final By signInHeader = By.xpath("//h1[contains(text(),'Sign in')]");
-
-
-
     // Actions
     public void enterEmail(String email) {
         WaitUtils.waitForElementVisible(driver, emailInput).sendKeys(email);

@@ -36,17 +36,6 @@ public class HomePage {
             actions.moveToElement(menu).perform();
         }
 
-        public boolean isYourOrdersVisible() {
-            return WaitUtils.waitForElementVisible(driver, yourorders).isDisplayed();
-        }
-
-        public boolean isYourAddressesVisible() {
-            return WaitUtils.waitForElementVisible(driver, youraddresses).isDisplayed();
-        }
-
-        public boolean isYourListsVisible() {
-            return WaitUtils.waitForElementVisible(driver, yourlists).isDisplayed();
-        }
 
         public void clickYourOrders() {
             WaitUtils.waitForElementClickable(driver, yourorders).click();
@@ -58,7 +47,7 @@ public class HomePage {
             WaitUtils.waitForElementClickable(driver, yourlists).click();
         }
 
-        public void clickmegasalesection() {
+        public void clicktodaysdealsesection() {
         WaitUtils.waitForElementClickable(driver, todaysdeals).click();
         }
 }
