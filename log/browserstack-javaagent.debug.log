@@ -375,3 +375,7 @@
 23:58:35.347 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
 23:58:41.760 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
 23:58:42.334 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+12:52:21.480 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+12:52:29.993 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+12:52:54.687 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
+12:52:55.612 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\Lenovo\IdeaProjects\Techneya_Task\log\key-metrics.json
